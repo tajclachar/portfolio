@@ -5,7 +5,7 @@ export const site = {
     headline: "Data Engineer",
     location: "Boston, MA",
     tagline: "I build data pipelines that turn days of manual work into a single command.",
-    intro: "I'm an M.S. Computer Science student at Northeastern and an analyst at Brown Brothers Harriman, where I automate reporting with Python and SQL. Before that I built the promo dashboards Wayfair's CMO read every morning, and automated finance reporting at MFS. Outside of work I shoot photos and video, and spend my time on fitness, music, and fashion.",
+    intro: "I'm an M.S. Computer Science student at Northeastern and an analyst at Brown Brothers Harriman, where I automate reporting with Python and SQL. Before that I built the promo dashboards Wayfair's CMO read every morning, and automated finance reporting at MFS. Outside of work I shoot photos and video, dance, go to concerts, and stay active.",
     description:
         "Taj Clachar is a data engineer and M.S. Computer Science student at Northeastern who builds tested, automated data pipelines in Python and SQL.",
     email: "tajclachar@gmail.com",
