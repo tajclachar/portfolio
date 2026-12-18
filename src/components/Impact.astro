@@ -1,0 +1,17 @@
+---
+import SectionTitle from "./SectionTitle.astro";
+import { metrics } from "../data/site";
+---
+
+<section>
+    <SectionTitle index="01" title="Impact" id="impact" />
+    <div class="grid grid-cols-2 gap-3">
+        {metrics.map((m, i) => (
+            <div class:list={["rounded-xl border border-line bg-panel p-5", i === 0 && "sm:row-span-2 sm:flex sm:flex-col sm:justify-end"]}>
+                <p class:list={["font-mono font-medium tracking-tight text-fg", i === 0 ? "text-4xl sm:text-5xl" : "text-2xl sm:text-3xl"]}>{m.value}</p>
+                <p class="mt-1 text-sm text-signal">{m.label}</p>
+                <p class="mt-1 text-sm text-muted">{m.context}</p>
+            </div>
+        ))}
+    </div>
+</section>
