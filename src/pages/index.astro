@@ -1,6 +1,17 @@
 ---
+import Base from "../layouts/Base.astro";
+import Nav from "../components/Nav.astro";
+import Intro from "../components/Intro.astro";
+import Impact from "../components/Impact.astro";
+import Experience from "../components/Experience.astro";
 ---
-<html lang="en">
-    <head><meta charset="utf-8" /><title>Taj Clachar</title></head>
-    <body><h1>Taj Clachar</h1></body>
-</html>
+
+<Base>
+    <div id="top"></div>
+    <Nav />
+    <main class="mx-auto max-w-3xl space-y-20 px-6 pb-24 pt-12">
+        <Intro />
+        <Impact />
+        <Experience />
+    </main>
+</Base>

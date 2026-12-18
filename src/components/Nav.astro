@@ -1,0 +1,30 @@
+---
+import { site } from "../data/site";
+const links = [
+    { href: "#impact", label: "Impact" },
+    { href: "#experience", label: "Experience" },
+    { href: "#projects", label: "Projects" },
+    { href: "#contact", label: "Contact" },
+];
+---
+
+<header class="sticky top-0 z-20 border-b border-transparent bg-ink/70 backdrop-blur-md transition-colors" data-nav>
+    <nav class="mx-auto flex max-w-3xl items-center justify-between px-6 py-4 text-sm">
+        <a href="#top" class="font-medium text-fg">{site.name}</a>
+        <ul class="flex gap-5 text-muted">
+            {links.map((l) => (
+                <li class="hidden sm:block">
+                    <a href={l.href} class="transition-colors hover:text-fg">{l.label}</a>
+                </li>
+            ))}
+            <li class="sm:hidden"><a href="#contact" class="hover:text-fg">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<script>
+    const nav = document.querySelector<HTMLElement>("[data-nav]");
+    const onScroll = () => nav?.classList.toggle("border-line", window.scrollY > 8);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+</script>

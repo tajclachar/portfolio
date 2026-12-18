@@ -1,0 +1,14 @@
+---
+interface Props {
+    index: string;
+    title: string;
+    id: string;
+}
+const { index, title, id } = Astro.props;
+---
+
+<h2 id={id} class="mb-6 flex scroll-mt-24 items-baseline gap-3 text-sm text-muted">
+    <span class="font-mono text-signal">{index}</span>
+    <span class="tracking-wide text-fg">{title}</span>
+    <span class="h-px flex-1 translate-y-[-3px] bg-line"></span>
+</h2>

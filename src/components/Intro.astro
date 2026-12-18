@@ -1,0 +1,32 @@
+---
+import { Image } from "astro:assets";
+import headshot from "../assets/headshot.jpg";
+import { site } from "../data/site";
+---
+
+<section class="grid gap-8 sm:grid-cols-[1fr_auto] sm:items-start">
+    <div>
+        <p class="mb-3 flex items-center gap-2 font-mono text-xs text-muted">
+            <span class="relative flex size-2">
+                <span class="absolute inline-flex size-full animate-ping rounded-full bg-signal opacity-60 motion-reduce:hidden"></span>
+                <span class="relative inline-flex size-2 rounded-full bg-signal"></span>
+            </span>
+            {site.location} · {site.headline}
+        </p>
+        <p class="text-xl leading-snug text-fg sm:text-2xl">{site.tagline}</p>
+        <p class="mt-5 leading-relaxed text-muted">{site.intro}</p>
+        <div class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+            <a class="link" href={`mailto:${site.email}`}>Email</a>
+            <a class="link" href={site.github} target="_blank" rel="noopener">GitHub</a>
+            <a class="link" href={site.linkedin} target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+    </div>
+    <Image
+        src={headshot}
+        alt={`Headshot of ${site.name}`}
+        width={176}
+        height={176}
+        class="size-28 rounded-xl border border-line object-cover sm:size-36"
+        loading="eager"
+    />
+</section>
