@@ -115,10 +115,7 @@ export const education = [
         school: "Northeastern University, D'Amore-McKim School of Business",
         degree: "B.S. Business Administration",
         dates: "Aug 2025",
-        details: [
-            "Concentrations in FinTech and Marketing Analytics, Minor in Data Science",
-            "VP of Marketing & Recruitment, Phi Delta Theta: grew social following 37% and recruited the largest class in chapter history",
-        ],
+        details: ["Concentrations in FinTech and Marketing Analytics, Minor in Data Science"],
     },
 ];
 
