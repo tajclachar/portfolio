@@ -1,0 +1,19 @@
+---
+import { Image } from "astro:assets";
+import film from "../assets/film.jpg";
+import SectionTitle from "./SectionTitle.astro";
+---
+
+<section>
+    <SectionTitle index="05" title="Off the clock" id="off-the-clock" />
+    <div class="grid items-center gap-8 sm:grid-cols-[auto_1fr]">
+        <figure class="w-56 rotate-[-2deg] bg-[#f4efe6] p-2.5 pb-9 shadow-2xl shadow-black/60 transition-transform duration-300 hover:rotate-0">
+            <Image src={film} alt="Taj smiling at a restaurant table, shot on 35mm film" width={448} class="aspect-[4/5] w-full object-cover" />
+            <figcaption class="mt-2 font-mono text-[11px] text-[#6b5d4a]">shot on 35mm</figcaption>
+        </figure>
+        <div class="space-y-4 leading-relaxed text-muted">
+            <p>When I'm not wrangling data, I'm usually behind a camera. I shoot photos and video, including on 35mm film. Running marketing for my fraternity meant 3 recruitment videos and 20 to 30 graphics a year, and it grew our following 37%.</p>
+            <p>The rest of the time goes to fitness, sports, music, dance, and fashion.</p>
+        </div>
+    </div>
+</section>
