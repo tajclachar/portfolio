@@ -1,0 +1,32 @@
+---
+import SectionTitle from "./SectionTitle.astro";
+import { education, techStack } from "../data/site";
+---
+
+<section>
+    <SectionTitle index="04" title="Education & Stack" id="education" />
+    <div class="space-y-6">
+        {education.map((e) => (
+            <div>
+                <div class="flex flex-wrap items-baseline justify-between gap-x-4">
+                    <p class="font-medium text-fg">{e.degree}</p>
+                    <span class="font-mono text-xs text-muted">{e.dates}</span>
+                </div>
+                <p class="text-sm text-muted">{e.school}</p>
+                <ul class="mt-2 space-y-1 text-sm text-muted">
+                    {e.details.map((d) => <li class="flex gap-3"><span class="mt-2 size-1 shrink-0 rounded-full bg-dim"></span>{d}</li>)}
+                </ul>
+            </div>
+        ))}
+    </div>
+    <dl class="mt-10 grid gap-x-6 gap-y-4 sm:grid-cols-[8rem_1fr]">
+        {techStack.map((g) => (
+            <>
+                <dt class="font-mono text-xs uppercase tracking-wider text-dim sm:pt-1">{g.label}</dt>
+                <dd class="flex flex-wrap gap-1.5">
+                    {g.items.map((it) => <span class="rounded-md bg-line px-2 py-0.5 text-sm text-fg">{it}</span>)}
+                </dd>
+            </>
+        ))}
+    </dl>
+</section>
