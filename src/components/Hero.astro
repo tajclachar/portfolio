@@ -6,7 +6,7 @@ import { site } from "../data/site";
     <div class="sticky top-0 flex h-dvh flex-col overflow-hidden">
         <h1 class="sr-only">{site.name}, {site.headline}</h1>
         <canvas class="absolute inset-0 size-full touch-pan-y" aria-hidden="true" data-dots></canvas>
-        <div class="pointer-events-none relative mt-auto flex items-end justify-between px-6 pb-8 font-mono text-xs text-muted">
+        <div class="pointer-events-none relative mt-auto flex items-end justify-between px-6 pb-8 font-mono text-xs text-fg/60 sm:text-sm">
             <p data-caption-start class="transition-opacity duration-300">move your cursor · scroll ↓</p>
             <p data-caption-end class="opacity-0 transition-opacity duration-300">raw data → structured</p>
             <p class="hidden sm:block">{site.location}</p>
