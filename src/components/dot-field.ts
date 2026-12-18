@@ -2,6 +2,7 @@
 // and as you scroll they rearrange into a rising bar chart.
 
 const SPACING_DESKTOP = 5;
+const DOT_SIZE = 2.6;
 const SPACING_MOBILE = 4;
 const MAX_DOTS = 4200;
 const REPEL_RADIUS = 70;
@@ -170,8 +171,8 @@ export function mountDotField(canvas: HTMLCanvasElement, section: HTMLElement) {
             const r = SKY[0] + (SIGNAL[0] - SKY[0]) * mix;
             const g = SKY[1] + (SIGNAL[1] - SKY[1]) * mix;
             const b = SKY[2] + (SIGNAL[2] - SKY[2]) * mix;
-            ctx.fillStyle = `rgba(${r | 0},${g | 0},${b | 0},${0.55 + speed * 0.45})`;
-            ctx.fillRect(pos[xi], pos[yi], 2, 2);
+            ctx.fillStyle = `rgba(${r | 0},${g | 0},${b | 0},${0.82 + speed * 0.18})`;
+            ctx.fillRect(pos[xi] - DOT_SIZE / 2, pos[yi] - DOT_SIZE / 2, DOT_SIZE, DOT_SIZE);
         }
     }
 
