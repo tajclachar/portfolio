@@ -11,12 +11,13 @@ import { experience } from "../data/site";
                 <span class:list={["absolute -left-[29px] top-6 size-2.5 rounded-full border-2 border-ink", i === 0 ? "bg-signal" : "bg-dim"]}></span>
                 <details class="group rounded-xl border border-line bg-panel transition-colors open:border-dim hover:border-dim" open={i === 0}>
                     <summary class="flex cursor-pointer list-none items-start justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden">
-                        <div>
+                        <div class="min-w-0">
                             <p class="font-medium text-fg">{job.role}</p>
                             <p class="text-sm text-muted">{job.company}</p>
+                            <p class="mt-1 font-mono text-xs text-muted sm:hidden">{job.dates}</p>
                         </div>
-                        <div class="flex shrink-0 items-center gap-3">
-                            <span class="font-mono text-xs text-muted">{job.dates}</span>
+                        <div class="flex shrink-0 items-center gap-3 pt-1">
+                            <span class="hidden font-mono text-xs text-muted sm:inline">{job.dates}</span>
                             <svg class="size-4 text-dim transition-transform group-open:rotate-180" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6l4 4 4-4" /></svg>
                         </div>
                     </summary>
